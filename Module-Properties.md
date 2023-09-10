@@ -1,4 +1,4 @@
-# Module Properties
+# Properties
 ViewportService contains 3 objects in it's properties, accessed via _**Module.[object]**_
 
 ### Module.Cache (table)
